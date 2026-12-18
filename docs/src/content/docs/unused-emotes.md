@@ -21,5 +21,5 @@ EmoteStats looks back up to 30 days by default. Use the buttons below the list t
 In this example from the [dashboard demo](https://emotestats.gg/demo), `:duckKnife:` was last used on December 17. It shows up as unused because we're only looking at December 18.
 
 :::note
-**Not seen** means there's no recorded use in your available history. People may have used the emote before EmoteStats joined your server.
+**Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server.
 :::
