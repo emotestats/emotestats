@@ -9,6 +9,14 @@ EmoteStats tracks custom emotes, stickers and reactions in your Discord server.
 
 [Add EmoteStats to Discord](https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup) and select your server. EmoteStats automatically starts tracking activity in channels it can access.
 
+## Checking channel access
+
+Run `/diagnostics` to see which channels EmoteStats can access. You'll need **Manage Server**.
+
+![EmoteStats marks #pets with a yellow dot for No history access. The reply suggests checking View Channel and Read Message History, then selecting Refresh.](../../assets/discord-diagnostics.webp)
+
+EmoteStats still tracks new activity in channels marked **No history access**, but older messages won't be included in your import.
+
 ## Importing history
 
 Want to see stats right away? Use `/setup` to import emote and sticker usage from the seven days before EmoteStats joined.
