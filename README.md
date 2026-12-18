@@ -15,15 +15,6 @@ See what's popular, what's not, and replace with confidence!
 
 </div>
 
-## Web Dashboard
-
-Every community gets its own individualized web dashboard.
-Dive deeper into your stats with interactive charts and a day-by-day breakdown of emote usage.
-
-[Dashboard Demo][Demo]
-
-[![Demo dashboard with emote rankings, usage shares, and daily trends](.github/assets/readme-dashboard.png)][Demo]
-
 ## Discord Bot
 
 Check your most popular emotes, find unused ones and generate graphs right from chat.
@@ -36,18 +27,17 @@ Check your most popular emotes, find unused ones and generate graphs right from 
 
 </div>
 
----
+## Web Dashboard
 
-<div align="center">
+Every community gets its own individualized web dashboard.
+Dive deeper into your stats with interactive charts and a day-by-day breakdown of emote usage.
 
-**[Privacy Policy] &nbsp;&nbsp;&bull;&nbsp;&nbsp; [Terms of Service]**
+[Dashboard Demo][Demo]
 
-</div>
+[![Demo dashboard with emote rankings, usage shares, and daily trends](.github/assets/readme-dashboard.png)][Demo]
 
 [Add to Discord]: https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot&permissions=85056
 [Demo]: https://emotestats.gg/demo
 [Commands]: https://emotestats.gg/commands
 [Support Server]: https://discord.gg/sVhVtWx
 [Roadmap]: https://emotestats.gg/roadmap
-[Privacy Policy]: https://emotestats.gg/privacy-policy
-[Terms of Service]: https://emotestats.gg/terms-of-service
