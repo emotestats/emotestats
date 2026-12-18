@@ -8,6 +8,8 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'EmoteStats',
+			logo: { src: './src/assets/emotestats.png' },
+			favicon: '/favicon.png',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/emotestats/emotestats' }],
 		}),
 	],
