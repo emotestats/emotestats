@@ -1,0 +1,5 @@
+@media (max-width: 22rem) {
+	:root {
+		--sl-nav-gap: 0.5rem;
+	}
+}
