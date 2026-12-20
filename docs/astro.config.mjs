@@ -13,7 +13,7 @@ export default defineConfig({
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/emotestats/emotestats' }],
 			sidebar: [
 				{ label: 'Getting Started', link: '/' },
-				{ label: 'Guides', items: ['dashboard', 'unused-emotes', 'usage-graphs'] },
+				{ label: 'Guides', items: ['dashboard', 'unused-emotes', 'usage-graphs', 'missing-stats'] },
 				{ label: 'Reference', items: ['usage-counts'] },
 			],
 		}),
