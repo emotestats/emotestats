@@ -11,6 +11,11 @@ export default defineConfig({
 			logo: { src: './src/assets/emotestats.png' },
 			favicon: '/favicon.png',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/emotestats/emotestats' }],
+			sidebar: [
+				{ label: 'Getting Started', link: '/' },
+				{ label: 'Guides', items: ['unused-emotes', 'usage-graphs'] },
+				{ label: 'Reference', items: ['usage-counts'] },
+			],
 		}),
 	],
 });
