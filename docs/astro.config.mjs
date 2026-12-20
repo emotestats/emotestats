@@ -7,10 +7,14 @@ export default defineConfig({
 	site: 'https://docs.emotestats.gg',
 	integrations: [
 		starlight({
-			title: 'EmoteStats',
+			title: 'EmoteStats Docs',
 			logo: { src: './src/assets/emotestats.png' },
 			favicon: '/favicon.png',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/emotestats/emotestats' }],
+			customCss: ['./src/styles/custom.css'],
+			social: [
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/emotestats/emotestats' },
+				{ icon: 'discord', label: 'Discord support server', href: 'https://discord.gg/sVhVtWx' },
+			],
 			sidebar: [
 				{ label: 'Getting Started', link: '/' },
 				{ label: 'Guides', items: ['dashboard', 'unused-emotes', 'usage-graphs', 'missing-stats'] },
