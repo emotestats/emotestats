@@ -3,11 +3,26 @@ title: Getting Started
 description: Add EmoteStats to your Discord server, import recent activity and view your stats.
 ---
 
-EmoteStats tracks custom emotes, stickers and reactions in your Discord server.
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+EmoteStats tracks custom emojis, stickers and reactions in your Discord server.
 
 ## Adding EmoteStats
 
-[Add EmoteStats to Discord](https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup) and select your server. EmoteStats automatically starts tracking activity in channels it can access.
+[Add EmoteStats to Discord](https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup) and select your server. Tracking starts in [channels EmoteStats can access](#checking-channel-access).
+
+## Viewing your stats
+
+<CardGrid>
+  <LinkCard title="Most used emojis" href="/most-used-emojis/" />
+  <LinkCard title="Unused emojis" href="/unused-emotes/" />
+  <LinkCard title="Dashboard guide" href="/dashboard/" />
+  <LinkCard title="Missing stats" href="/missing-stats/" />
+</CardGrid>
+
+Run `/top emotes`, `/top reacts` or `/top stickers` in Discord to see what's popular. Use `/dashboard` for a day-by-day breakdown.
+
+[View all commands](https://emotestats.gg/commands) · [Try the dashboard demo](https://emotestats.gg/demo)
 
 ## Checking channel access
 
@@ -40,30 +55,6 @@ You have seven days after EmoteStats joins to start. Each server gets **one impo
 
 Run `/setup` again to [check progress](/missing-stats/#checking-import-progress) or see if EmoteStats [skipped any channels](/missing-stats/#skipped-channels-and-incomplete-imports).
 
-## Viewing your stats
-
-See what's popular in your server directly from Discord.
-
-<div class="top-commands">
-
-| Command | Shows |
-| --- | --- |
-| `/top emotes` | Most popular emotes in messages |
-| `/top reacts` | Most popular reactions |
-| `/top stickers` | Most popular stickers |
-
-By default, `/top` shows the longest available time range. When you have more than one option, use the dropdown below the rankings to switch ranges.
-
-![Top Emotes with All history selected and dogeKek in first place.](../../assets/discord-top-emotes.webp)
-
-</div>
-
-Use `/dashboard` to open your server's web dashboard.
-
-[View all commands](https://emotestats.gg/commands) · [Try the dashboard demo](https://emotestats.gg/demo)
-
 <style>{`
   .setup-reply img { width: 552px; }
-  .top-commands code { white-space: nowrap; }
-  .top-commands img { width: 396px; }
 `}</style>
