@@ -1,6 +1,6 @@
 ---
-title: Getting Started
-description: Add EmoteStats to your Discord server, import recent activity and view your stats.
+title: How to set up EmoteStats
+description: Add EmoteStats to your Discord server, check channel permissions and use /setup to import activity from the seven days before the bot joined.
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
@@ -9,7 +9,9 @@ EmoteStats tracks custom emojis, stickers and reactions in your Discord server.
 
 ## Adding EmoteStats
 
-[Add EmoteStats to Discord](https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup) and select your server. Tracking starts in [channels EmoteStats can access](#checking-channel-access).
+[Add EmoteStats to Discord](https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup) and choose your server. You can also get the link with `/invite` in a server that already has EmoteStats.
+
+Once installed, the bot tracks new activity in [channels it can access](#checking-channel-access). You only need [`/setup`](#importing-history) to import earlier activity.
 
 ## Viewing your stats
 
@@ -38,7 +40,7 @@ Anyone with your server's ID can view its dashboard. Activity from private chann
 
 ## Importing history
 
-Want to see stats right away? You can import emote and sticker usage from the seven days before EmoteStats joined. Reactions aren't included.
+Use `/setup` to import emote and sticker usage from the seven days before EmoteStats joined. Reactions aren't included.
 
 You have seven days after EmoteStats joins to start. Each server gets **one import**, so you can't add a missed channel later.
 

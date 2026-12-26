@@ -1,6 +1,6 @@
 ---
 title: Using the dashboard
-description: Check daily emote, reaction and sticker usage, choose a custom date range and see how far back your server's stats go.
+description: Check daily usage, choose a custom date range and find past stats for deleted emojis and stickers on your Discord server.
 ---
 
 Run `/dashboard` in your Discord server and select **Open Dashboard**. Anyone with your server's ID can [view its stats](/privacy/).
@@ -39,10 +39,14 @@ Free servers can view up to 90 days of stats. If your server has Premium and old
 
 ## Deleted emotes and stickers
 
-Choose a time range when people used the emote or sticker. Open **Filters** and turn on **Deleted** to include it in the rankings and charts.
+Discord commands leave out deleted emojis and stickers. The dashboard shows their stats for dates within your server's [available history](#available-history).
 
-With **Since Added** selected, `:popCat:` ranks first with 125 messages. Its last use was December 25.
+1. Choose **Emotes** for emojis sent in chat, **Reacts** for reactions or **Stickers** for stickers.
+2. [Choose a date range](#choosing-a-custom-range) when people used them.
+3. Open **Filters** and turn on **Deleted** to include them in the rankings and charts.
+
+With **Since Added** selected, `:popCat:` ranks first with 125 messages, most recently on December 25.
 
 ![The expanded Top Emotes list shows a red Deleted label next to popCat in first place.](../../assets/dashboard-deleted.webp)
 
-If you upload another emote with the same name, EmoteStats tracks the two separately. Look for the **Deleted** label on the original.
+If you upload another emoji or sticker with the same name, EmoteStats tracks it separately. Look for the **Deleted** label on the original.
