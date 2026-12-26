@@ -1,19 +1,21 @@
 ---
 title: Troubleshooting missing stats
-description: Check your dashboard filters, channel permissions and history import when stats are missing.
+description: Find missing emojis and stickers, check channel permissions and see why a Discord history import skipped channels or stopped early.
 ---
 
 Run `/dashboard` in Discord and select **Open Dashboard**. If you see **Reset filters**, use it first. Then [check the date range](/dashboard/#choosing-a-custom-range). The dashboard uses UTC, so the date can differ from the one you see in Discord.
 
 ## An emote is missing
 
-Check **Emotes** if someone sent it in a message or **Reacts** if they used it as a reaction. If a bot used the emote, turn on **Bots** under **Filters** → **Activity**.
+Check **Emotes** if someone sent it in a message or **Reacts** if they used it as a reaction.
+
+Under [**Filters** → **Activity**](/usage-counts/#do-bots-and-integrations-count), turn on **Bots** to include bot messages and reactions. On **Emotes**, turn on **Integrations** for messages sent through webhooks.
 
 ## An emote or sticker was deleted
 
-Discord commands leave out deleted emotes and stickers. To [see their past usage](/dashboard/#deleted-emotes-and-stickers), open **Filters** on the dashboard and turn on **Deleted**.
+To find [an emoji or sticker you removed](/dashboard/#deleted-emotes-and-stickers), choose dates when people used it. Open **Filters** and turn on **Deleted**. Discord commands leave it out.
 
-If the dashboard says all matches were deleted, select **Show Deleted**.
+If all the matches were removed, select **Show Deleted**.
 
 ## Activity is missing from one channel
 

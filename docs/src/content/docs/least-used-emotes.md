@@ -38,3 +38,5 @@ Run `/dashboard` in Discord, open the **Emotes** tab and select **Bottom** next 
 In this example from the [dashboard demo](https://emotestats.gg/demo), `:mlem:` comes first with 35 messages.
 
 To see emotes with no messages, select **Show unused**. Switch to **Messages + Reacts** to exclude emotes people used as reactions.
+
+To see only animated emotes, open **Filters** on the **Emotes** tab. Leave **Animated** on and turn off **Non-animated**.

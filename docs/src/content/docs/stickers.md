@@ -1,6 +1,6 @@
 ---
 title: Checking sticker usage
-description: Find unused stickers in your Discord server, compare your most and least used stickers and check when each sticker was added.
+description: Find your Discord server's most used, least used and unused stickers, filter for animated stickers and check when each sticker was added.
 ---
 
 Run `/top stickers` in Discord to see which of your server's stickers people send most often. EmoteStats counts each sticker once per message. Stickers from other servers and Discord sticker packs are left out.
@@ -33,4 +33,10 @@ Check **Added** before replacing a sticker. `otteryay` was added on December 22,
 
 ## Why do the lists differ?
 
-If a bot is the only one sending a sticker, it can appear unused on your dashboard. `/unused stickers` includes bots and integrations. To compare the lists, turn on **Bots** and **Integrations** under **Filters** → **Activity** for the same dates.
+If a bot is the only one sending a sticker, it can appear unused on your dashboard. `/unused stickers` includes bots and integrations. To compare the lists, choose the same dates and turn on [**Bots** and **Integrations**](/usage-counts/#do-bots-and-integrations-count) under **Filters** → **Activity**.
+
+## Animated stickers
+
+Use `/top stickers type:animated` to rank animated stickers. To find ones nobody sent, run `/unused stickers type:animated`.
+
+On the **Stickers** tab of your [dashboard](/dashboard/), open **Filters**. Leave **Animated** on and turn off **Non-animated**. The same filter applies when you select **Show unused**.
