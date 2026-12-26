@@ -5,7 +5,7 @@ description: Find unused emotes in Discord and check their last use on your serv
 
 Run `/unused emotes` in Discord to find custom emojis nobody has used in a message or as a reaction. For emotes people still send occasionally, try [`/bottom emotes`](/least-used-emotes/).
 
-EmoteStats looks back up to 30 days by default. The dropdown below the list only appears when more than one time range is available. With enough history, you can choose longer ranges like **Last 60 days**.
+`/unused emotes` defaults to **Last 30 days** when available. Otherwise, it uses **All history**. The dropdown below the list only appears when more than one time range is available. With enough history, you can choose longer ranges like **Last 60 days**.
 
 ![Four unused emotes with the time range dropdown open. Last 30 days is selected, with options for Last 7 days, Last 60 days and All history.](../../assets/discord-unused.webp)
 
@@ -23,6 +23,8 @@ In this [dashboard demo](https://emotestats.gg/demo) example, nobody sent `:duck
 :::note
 **Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server or in a [channel the import skipped](/missing-stats/#skipped-channels-and-incomplete-imports).
 :::
+
+To check just reactions, use [**Reactions Only**](/reactions/#finding-unused-reactions) on the **Reacts** tab.
 
 ## Why do the lists differ?
 

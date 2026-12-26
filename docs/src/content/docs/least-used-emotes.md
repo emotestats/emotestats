@@ -3,7 +3,7 @@ title: Finding your least used emojis
 description: Compare /bottom emotes and /unused emotes in Discord and check reactions before replacing an emote.
 ---
 
-Run `/bottom emotes` in Discord to see which custom emojis appear in the fewest messages from people in your server. Emotes with zero messages are left out.
+Run `/bottom emotes` in Discord to see which custom emojis appear in the fewest messages from people in your server. Emotes with zero messages are left out. For the least used reactions, run [`/bottom reacts`](/reactions/#least-used-reactions).
 
 Use [`/unused emotes`](/unused-emotes/) to find emotes nobody used in a message or as a reaction. Even a reaction from a bot counts as a use.
 

@@ -22,9 +22,9 @@ Deleting the message doesn't undo those uses.
 
 ## Reactions and stickers
 
-If three people react to the same message with `:duckKnife:`, that's three reactions. Removing and re-adding your reaction still counts as one.
+If three people react to the same message with `:duckKnife:`, that's three reactions in [`/top reacts`](/reactions/). Your reaction counts once, even if you remove it and add it again or use a Super Reaction with the same emoji.
 
-Run `/top stickers` to see your server's most popular stickers. Each sticker counts once per message.
+Run [`/top stickers`](/stickers/) to see your server's most popular stickers. Each sticker counts once per message.
 
 :::note
 The dashboard shows activity from people by default. Under **Filters** → **Activity**, you can include bots on all three tabs and integrations on **Emotes** and **Stickers**.

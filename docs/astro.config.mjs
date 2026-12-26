@@ -17,7 +17,10 @@ export default defineConfig({
 			],
 			sidebar: [
 				{ label: 'Getting Started', link: '/' },
-				{ label: 'Explore your stats', items: ['most-used-emojis', 'dashboard', 'usage-graphs'] },
+				{
+					label: 'Explore your stats',
+					items: ['most-used-emojis', 'reactions', 'stickers', 'dashboard', 'usage-graphs'],
+				},
 				{ label: 'Make room for new emojis', items: ['unused-emotes', 'least-used-emotes'] },
 				{ label: 'Help and reference', items: ['missing-stats', 'usage-counts'] },
 			],
