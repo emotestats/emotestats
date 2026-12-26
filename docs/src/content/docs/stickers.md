@@ -21,7 +21,7 @@ Use `/unused stickers` to find stickers nobody sent. Each result shows when the 
 2. Choose **Stickers** and [set the date range](/dashboard/#choosing-a-custom-range).
 3. Select **Bottom** to see the stickers with the fewest messages.
 
-![Bottom Stickers for the last seven days shows pikanugget first with 20 messages, followed by otterhug with 36 and laugh with 46.](../../assets/dashboard-bottom-stickers.png)
+![With Last 7 days selected, pikanugget appears in the fewest messages at 20, followed by otterhug with 36 and laugh with 46.](../../assets/dashboard-bottom-stickers.png)
 
 In this [dashboard demo](https://emotestats.gg/demo) example, `pikanugget` comes first in **Bottom Stickers**. People sent it in 20 messages from December 20 to 26.
 

@@ -15,7 +15,7 @@ Run `/bottom reacts` to see which emojis had the fewest reactions. Emojis with n
 2. Choose **Reacts** and [set the same date range](/dashboard/#choosing-a-custom-range).
 3. Select **Bottom** to see the least used reactions.
 
-![Bottom Reacts for the last seven days shows dogConfused with 6 reactions, dogeWave with 8 and wut with 11.](../../assets/dashboard-bottom-reacts.png)
+![With Last 7 days selected, dogConfused has the fewest reactions at 6, followed by dogeWave with 8 and wut with 11.](../../assets/dashboard-bottom-reacts.png)
 
 In this [dashboard demo](https://emotestats.gg/demo) example, `:dogConfused:` comes first with six reactions from December 20 to 26.
 

@@ -17,6 +17,7 @@ export default defineConfig({
 			],
 			sidebar: [
 				{ label: 'Getting Started', link: '/' },
+				{ label: 'Discord commands', link: '/discord-commands/' },
 				{
 					label: 'Explore your stats',
 					items: ['most-used-emojis', 'reactions', 'stickers', 'dashboard', 'usage-graphs'],

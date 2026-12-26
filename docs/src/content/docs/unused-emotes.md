@@ -7,7 +7,7 @@ Run `/unused emotes` in Discord to find custom emojis nobody has used in a messa
 
 `/unused emotes` defaults to **Last 30 days** when available. Otherwise, it uses **All history**. The dropdown below the list only appears when more than one time range is available. With enough history, you can choose longer ranges like **Last 60 days**.
 
-![Four unused emotes with the time range dropdown open. Last 30 days is selected, with options for Last 7 days, Last 60 days and All history.](../../assets/discord-unused.webp)
+![Four unused emotes with Last 30 days selected. The open dropdown also offers Last 7 days, Last 60 days and All history.](../../assets/discord-unused.webp)
 
 ## On the dashboard
 
