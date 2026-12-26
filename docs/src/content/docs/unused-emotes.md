@@ -5,9 +5,9 @@ description: Find unused emotes in Discord and check their last use on your serv
 
 Run `/unused emotes` in Discord to find emotes nobody has used in a message or as a reaction.
 
-EmoteStats looks back up to 30 days by default. Use the buttons below the list to change the time period. Options like **1 week** and **2 months** appear once you have enough history.
+EmoteStats looks back up to 30 days by default. The dropdown below the list only appears when more than one time range is available. With enough history, you can choose longer ranges like **Last 60 days**.
 
-![EmoteStats lists four unused emotes in Discord, with All, 1 week and Open Dashboard buttons below the reply.](../../assets/discord-unused.webp)
+![Four unused emotes with the time range dropdown open. Last 30 days is selected, with options for Last 7 days, Last 60 days and All history.](../../assets/discord-unused.webp)
 
 ## On the dashboard
 
