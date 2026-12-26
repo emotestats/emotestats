@@ -24,6 +24,8 @@ In this [dashboard demo](https://emotestats.gg/demo) example, nobody sent `:duck
 **Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server or in a [channel the import skipped](/missing-stats/#skipped-channels-and-incomplete-imports).
 :::
 
+To check just reactions, use [**Reactions Only**](/reactions/#finding-unused-reactions) on the **Reacts** tab.
+
 ## Why do the lists differ?
 
 Say a bot reacts with `:duckKnife:` every day, but nobody else uses it. It can still show up as unused on your dashboard.
