@@ -21,7 +21,7 @@ EmoteStats looks back up to 30 days by default. The dropdown below the list only
 In this [dashboard demo](https://emotestats.gg/demo) example, nobody sent `:duckKnife:` or reacted with it on December 20. **Last used** shows December 18. The [weekly graph](/dashboard/#checking-daily-usage) shows it in 35 messages over the next six days.
 
 :::note
-**Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server.
+**Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server or in a [channel the import skipped](/missing-stats/#skipped-channels-and-incomplete-imports).
 :::
 
 ## Why do the lists differ?
