@@ -17,7 +17,10 @@ export default defineConfig({
 			],
 			sidebar: [
 				{ label: 'Getting Started', link: '/' },
-				{ label: 'Guides', items: ['dashboard', 'unused-emotes', 'usage-graphs', 'missing-stats'] },
+				{
+					label: 'Guides',
+					items: ['dashboard', 'least-used-emotes', 'unused-emotes', 'usage-graphs', 'missing-stats'],
+				},
 				{ label: 'Reference', items: ['usage-counts'] },
 			],
 		}),
