@@ -3,7 +3,9 @@ title: Using the dashboard
 description: Check daily emote, reaction and sticker usage, choose a custom date range and see how far back your server's stats go.
 ---
 
-Run `/dashboard` in your Discord server and select **Open Dashboard**. You can also try the [dashboard demo](https://emotestats.gg/demo). The sample emotes change each time you load it.
+Run `/dashboard` in your Discord server and select **Open Dashboard**. Anyone with your server's ID can [view its stats](/privacy/).
+
+You can also try the [dashboard demo](https://emotestats.gg/demo). The sample emotes change each time you load it.
 
 Choose **Emotes**, **Reacts** or **Stickers**, then use the calendar next to **Filters** to set the date range for the rankings and charts.
 
