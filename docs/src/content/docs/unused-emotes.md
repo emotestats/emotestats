@@ -1,6 +1,6 @@
 ---
 title: Finding unused emojis
-description: Find unused Discord emojis with /unused emotes and check when each was last sent or used as a reaction on your server.
+description: Find unused Discord emojis with /unused emotes. Check the dashboard to see when each was last sent or used as a reaction.
 ---
 
 Run `/unused emotes` in Discord to find custom emojis nobody has used in a message or as a reaction. For emotes people still send occasionally, try [`/bottom emotes`](/least-used-emotes/).

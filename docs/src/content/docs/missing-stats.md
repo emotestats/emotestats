@@ -15,7 +15,7 @@ Under [**Filters** → **Activity**](/usage-counts/#do-bots-and-integrations-cou
 
 To find [an emoji or sticker you removed](/dashboard/#deleted-emotes-and-stickers), choose dates when people used it. Open **Filters** and turn on **Deleted**. Discord commands leave it out.
 
-If all the matches were removed, select **Show Deleted**.
+If the dashboard says all matches were removed, select **Show Deleted** instead.
 
 ## Activity is missing from one channel
 

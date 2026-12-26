@@ -39,7 +39,7 @@ Free servers can view up to 90 days of stats. If your server has Premium and old
 
 ## Deleted emotes and stickers
 
-Discord commands leave out deleted emojis and stickers. You can still see their stats on the dashboard.
+Discord commands leave out deleted emojis and stickers. The dashboard shows their stats for dates within your server's [available history](#available-history).
 
 1. Choose **Emotes** for emojis sent in chat, **Reacts** for reactions or **Stickers** for stickers.
 2. [Choose a date range](#choosing-a-custom-range) when people used them.
