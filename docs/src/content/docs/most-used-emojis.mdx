@@ -1,0 +1,46 @@
+---
+title: Finding your most used emojis
+description: See which custom emojis people send most in your Discord server and compare them with your most popular reactions using EmoteStats.
+---
+
+Run `/top emotes` in your Discord server to see which custom emojis appear in the most messages. For the most popular reactions, run `/top reacts`.
+
+## Reading the rankings
+
+In this example, `:dogeKek:` ranks first with 6,472 uses. That's how many messages included it. If someone sends the same emoji three times in one message, [it counts once](/usage-counts/).
+
+<div class="top-emotes">
+
+![Top Emotes with dogeKek first, All history selected and a Next button below the ten results.](../../assets/discord-top-emotes.webp)
+
+</div>
+
+`/top` starts with the longest available time range. Here, **All history** goes back to October 15, 2026. Use the dropdown below the rankings to switch ranges when more than one is available.
+
+Select **Next** for more results. To see up to 25 emotes per page instead of 10, run `/top emotes amount:25`. To show only animated emojis, use `/top emotes type:animated`.
+
+## Comparing messages and reactions
+
+Compare `/top emotes` and `/top reacts` over the same dates. If you [imported history](/#importing-history), **All history** can start up to seven days earlier for messages because imports skip reactions.
+
+Once you have a week of stats, you can compare the rankings on your dashboard.
+
+1. Run `/dashboard` in Discord and select **Open Dashboard**.
+2. On the **Emotes** tab, open the calendar and choose **Last 7 days**.
+3. Switch to **Reacts** and check that the same dates are selected.
+
+![Top Reacts for the last seven days with tiredCat first at 34 reactions, doggoWink second at 33 and angeryDoge third at 27.](../../assets/dashboard-reacts.png)
+
+In this [dashboard demo](https://emotestats.gg/demo) example, `:tiredCat:` led both lists from December 20 to 26 with [64 messages](/dashboard/#checking-daily-usage) and 34 reactions. Nobody sent `:doggoWink:` in a message that week, but it came second with 33 reactions.
+
+Before replacing one of your [least used emotes](/least-used-emotes/), check how it ranks on the **Reacts** tab.
+
+For emotes nobody sent, select **Show unused** on the **Emotes** tab. Here, `:doggoWink:` appears under **Messages Only** and disappears when you switch to [**Messages + Reacts**](/unused-emotes/#on-the-dashboard).
+
+## Graphing emoji usage
+
+To see how your top ten emotes change from day to day, run [`/graph emotes`](/usage-graphs/). Use `/graph reacts` for reactions.
+
+<style>{`
+  .top-emotes img { width: 396px; }
+`}</style>

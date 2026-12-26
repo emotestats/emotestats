@@ -3,7 +3,7 @@ title: Graphing emote usage
 description: Graph your server's top 10 emotes in Discord and compare daily message counts with running totals.
 ---
 
-Run `/graph emotes` in Discord to compare your server's top 10 emotes. Once you have a week of history, select **Last 7 days** from the dropdown below the graph.
+Run `/graph emotes` in Discord to compare your server's [top 10 emotes](/most-used-emojis/). Once you have a week of history, select **Last 7 days** from the dropdown below the graph.
 
 ![Daily message counts for ten emotes with Last 7 days selected.](../../assets/discord-graph.webp)
 
