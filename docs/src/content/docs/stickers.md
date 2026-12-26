@@ -13,7 +13,7 @@ Run `/bottom stickers` to see which stickers people sent the least. Stickers wit
 
 Use `/unused stickers` to find stickers nobody sent. Each result shows when the sticker was added.
 
-`/unused stickers` looks back up to 30 days by default. `/bottom stickers` starts with the longest available range. If both lists have dropdowns, choose the same range before comparing them.
+`/unused stickers` defaults to **Last 30 days** when available. Otherwise, it uses **All history**. `/bottom stickers` starts with the longest available range. If both lists have dropdowns, choose the same range before comparing them.
 
 ## On the dashboard
 

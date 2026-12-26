@@ -36,5 +36,5 @@ On the **Emotes** tab, select **Show unused**. An emoji that appears under **Mes
 For example, nobody sent `:doggoWink:` that week, but it [ranked second with 33 reactions](/most-used-emojis/#comparing-messages-and-reactions).
 
 :::note
-[Importing history](/#importing-history) skips reactions. Reaction stats can start up to seven days later than message stats.
+[Importing history](/#importing-history) adds up to seven days of emote and sticker usage. It skips reactions.
 :::
