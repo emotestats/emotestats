@@ -9,6 +9,12 @@ Run `/dashboard` in Discord and select **Open Dashboard**. If you see **Reset fi
 
 Check **Emotes** if someone sent it in a message or **Reacts** if they used it as a reaction. If a bot used the emote, turn on **Bots** under **Filters** → **Activity**.
 
+## An emote or sticker was deleted
+
+Discord commands leave out deleted emotes and stickers. To [see their past usage](/dashboard/#deleted-emotes-and-stickers), open **Filters** on the dashboard and turn on **Deleted**.
+
+If the dashboard says all matches were deleted, select **Show Deleted**.
+
 ## Activity is missing from one channel
 
 Ask someone with **Manage Server** to run `/diagnostics` in Discord and find the channel.
