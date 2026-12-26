@@ -15,7 +15,7 @@ Run `/diagnostics` to see which channels EmoteStats can access. You'll need **Ma
 
 ![EmoteStats marks #pets with a yellow dot for No history access. The reply suggests checking View Channel and Read Message History, then selecting Refresh.](../../assets/discord-diagnostics.webp)
 
-EmoteStats still tracks new activity in channels marked **No history access**, but older messages won't be included in your import.
+In `#pets`, **No history access** means EmoteStats tracks new activity but can't read older messages. To include `#pets` in your import, give EmoteStats **Read Message History** there and select **Refresh**.
 
 :::note[Who can see my stats?]
 Anyone with your server's ID can view its dashboard. Activity from private channels EmoteStats can access contributes to your server's totals. The dashboard doesn't show message contents or individual member activity.
@@ -23,11 +23,14 @@ Anyone with your server's ID can view its dashboard. Activity from private chann
 
 ## Importing history
 
-Want to see stats right away? You can import emote and sticker usage from the seven days before EmoteStats joined.
+Want to see stats right away? You can import emote and sticker usage from the seven days before EmoteStats joined. Reactions aren't included.
 
-1. Run `/setup` in Discord.
-2. Check that the channels you want are marked **Ready to import**.
-3. Select **Import 7 Days**.
+You have seven days after EmoteStats joins to start. Each server gets **one import**, so you can't add a missed channel later.
+
+1. Run `/setup` in Discord. You'll need **Manage Server**.
+2. Check each page for a green dot (**Ready to import**) next to every channel you want to include.
+3. If you change [channel permissions](/missing-stats/#activity-is-missing-from-one-channel), select **Refresh**.
+4. Select **Import 7 Days**.
 
 <div class="setup-reply">
 
@@ -35,9 +38,7 @@ Want to see stats right away? You can import emote and sticker usage from the se
 
 </div>
 
-:::note
-You have seven days after adding EmoteStats to start your one-time import. You'll need the Manage Server permission. Reactions aren't included.
-:::
+Run `/setup` again to [check progress](/missing-stats/#checking-import-progress) or see if EmoteStats [skipped any channels](/missing-stats/#skipped-channels-and-incomplete-imports).
 
 ## Viewing your stats
 
