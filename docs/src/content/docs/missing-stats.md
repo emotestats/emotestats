@@ -3,7 +3,7 @@ title: Troubleshooting missing stats
 description: Check your dashboard filters, channel permissions and history import when stats are missing.
 ---
 
-Run `/dashboard` in Discord and select **Open Dashboard**. If you see **Reset filters**, use it first. Then check that the date range includes the day you're looking for.
+Run `/dashboard` in Discord and select **Open Dashboard**. If you see **Reset filters**, use it first. Then [check the date range](/dashboard/#choosing-a-custom-range). The dashboard uses UTC, so the date can differ from the one you see in Discord.
 
 ## An emote is missing
 

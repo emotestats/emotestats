@@ -12,13 +12,13 @@ EmoteStats looks back up to 30 days by default. The dropdown below the list only
 ## On the dashboard
 
 1. Run `/dashboard` in Discord and open your server's dashboard.
-2. On the **Emotes** tab, choose a time range and select **Show unused**.
+2. On the **Emotes** tab, [choose a date range](/dashboard/#choosing-a-custom-range) and select **Show unused**.
 3. Switch from **Messages Only** to **Messages + Reacts** to include reactions.
 4. Select **Last used** to sort the list by date.
 
-![Unused Emotes with Messages + Reacts selected. The last use of duckKnife was December 17, and the other emotes show Not seen.](../../assets/unused-emotes.png)
+![Unused Emotes with Messages + Reacts selected. For December 20, the list shows duckKnife last used on December 18 and Not seen for angy and doge2.](../../assets/unused-emotes.png)
 
-In this example from the [dashboard demo](https://emotestats.gg/demo), `:duckKnife:` was last used on December 17. It shows up as unused because we're only looking at December 18.
+In this [dashboard demo](https://emotestats.gg/demo) example, nobody sent `:duckKnife:` or reacted with it on December 20. **Last used** shows December 18. The [weekly graph](/dashboard/#checking-daily-usage) shows it in 35 messages over the next six days.
 
 :::note
 **Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server.
