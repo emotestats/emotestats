@@ -22,7 +22,7 @@ export default defineConfig({
 					items: ['most-used-emojis', 'reactions', 'stickers', 'dashboard', 'usage-graphs'],
 				},
 				{ label: 'Make room for new emojis', items: ['unused-emotes', 'least-used-emotes'] },
-				{ label: 'Help and reference', items: ['missing-stats', 'usage-counts'] },
+				{ label: 'Help and reference', items: ['missing-stats', 'usage-counts', 'privacy'] },
 			],
 		}),
 	],
