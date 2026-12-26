@@ -23,3 +23,9 @@ In this example from the [dashboard demo](https://emotestats.gg/demo), `:duckKni
 :::note
 **Not seen** means there's no matching activity in your available history through the selected end date. People may have used the emote before EmoteStats joined your server.
 :::
+
+## Why do the lists differ?
+
+Say a bot reacts with `:duckKnife:` every day, but nobody else uses it. It can still show up as unused on your dashboard.
+
+In Discord, `/unused emotes` includes activity from bots and integrations. To compare the two lists, choose the same time range, enable **Bots** and **Integrations** under **Filters** → **Activity**, then select **Messages + Reacts**.
