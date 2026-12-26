@@ -1,21 +1,65 @@
 ---
 title: Using the dashboard
-description: Check daily usage, choose a custom date range and find past stats for deleted emojis and stickers on your Discord server.
+description: See when a Discord emoji was last used, read usage percentages and daily trends, and check past stats for deleted emojis and stickers.
 ---
 
 Run `/dashboard` in your Discord server and select **Open Dashboard**. Anyone with your server's ID can [view its stats](/privacy/).
 
-You can also try the [dashboard demo](https://emotestats.gg/demo). The sample emotes change each time you load it.
+Choose **Emotes** for custom emojis sent in chat, **Reacts** for [emoji reactions](/reactions/) or **Stickers** for [sticker usage](/stickers/). Use the calendar next to **Filters** to choose a date range.
 
-Choose **Emotes**, **Reacts** or **Stickers**, then use the calendar next to **Filters** to set the date range for the rankings and charts.
+## Reading the rankings
+
+On **Emotes**, choose **Last 7 days** once you have a week of stats. Switch from **List** to **Grid** to see more emojis at once. Both views use the same order.
+
+![The Emotes tab with Last 7 days and Grid selected. Top Emotes shows tiredCat first with 64 messages and duckKnife seventh with 35.](../../assets/dashboard.png)
+
+In this [dashboard demo](https://emotestats.gg/demo) example, `:tiredCat:` led the week with 64 messages. The sample emojis change when you reload the demo.
+
+Choose **Bottom** for the [least used emojis](/least-used-emotes/). For emojis nobody sent, select [**Show unused**](/unused-emotes/#on-the-dashboard).
+
+## When was an emoji last used?
+
+In **List** view, select **Expand rankings** (the diagonal arrows next to **Grid**). On wider screens, the expanded rankings show **Added**, **Last used** and **Share**. If those columns are missing on your phone, try turning it sideways.
+
+![The expanded Top Emotes list shows duckKnife in seventh place, added November 16, 2025 and last used December 26, 2026. Its share is 6.15%.](../../assets/dashboard-rankings.png)
+
+**Last used** shows the most recent use within your dates and filters. For `:duckKnife:`, that's December 26, 2026. Switch to **Reacts** to check its last use as a reaction.
+
+You can change the dates and filters while a panel is expanded. Select **Back to Dashboard** (**Back** on phones) or press **Esc** to return.
+
+## What does Share mean?
+
+**Share** is each emoji's percentage of the total for your dates and filters. Expand **Top Emotes %** and select an emoji in the breakdown to highlight its slice.
+
+![The expanded percentage chart highlights duckKnife with 35 messages and a 6.2% share.](../../assets/dashboard-share.png)
+
+The counts for all 19 emojis add up to 569. A message with both `:duckKnife:` and `:tiredCat:` adds one to each emoji's count.
+
+For `:duckKnife:`, 35 out of 569 gives **6.15%** in the list. The chart rounds that to **6.2%**.
+
+The chart groups emojis outside the top 20 under **Other Emotes**. Check the expanded list for their individual shares.
 
 ## Checking daily usage
 
-On the **Emotes** tab, choose **Last 7 days** once you have a week of stats. Select an emote's name below **Top Emote Trends** to highlight its line. Drag across the graph to see how many messages included it each day.
+Expand **Top Emote Trends**. Select an emoji's name below the graph to pin its line. Drag across the graph or use the left and right arrow keys to see how often it was used each day. Select the name again to unpin it.
 
-![The weekly rankings show duckKnife in seventh place with 35 messages. The graph highlights 14 messages on December 23.](../../assets/dashboard.png)
+![The expanded trends chart shows duckKnife pinned, with 14 messages on December 23.](../../assets/dashboard-trends.png)
 
-People sent `:duckKnife:` in 35 messages from December 20 to 26. It appeared in 14 messages on December 23 and none on December 20.
+From December 20 to 26, `:duckKnife:` appeared in 35 messages, including 14 on December 23 and none on December 20.
+
+When more than ten emojis were used, the graph starts on **Top 10**. Choose **Bottom 10** for the least used or **All** for up to the top 25. Switching to **Bottom** in the rankings doesn't change the graph.
+
+For emojis outside both groups, [check the expanded list](#when-was-an-emoji-last-used) for totals and last use.
+
+## Counting repeated emojis
+
+On **Emotes**, open **Filters**. Under **Metric**, switch from **Messages** to **Count** to [include repeats](/usage-counts/).
+
+![The Emotes filters with Count selected under Metric. Both animation types are on and Deleted, Bots and Integrations are off.](../../assets/dashboard-filters.png)
+
+The expanded list now shows **Occurrences**. That week, `:duckKnife:` appeared **45 times** in **35 messages**. Counting repeats moves it from seventh to tenth.
+
+Under **Activity**, you can also [include bots and integrations](/usage-counts/#do-bots-and-integrations-count).
 
 ## Choosing a custom range
 
@@ -41,7 +85,7 @@ Free servers can view up to 90 days of stats. If your server has Premium and old
 
 Discord commands leave out deleted emojis and stickers. The dashboard shows their stats for dates within your server's [available history](#available-history).
 
-1. Choose **Emotes** for emojis sent in chat, **Reacts** for reactions or **Stickers** for stickers.
+1. Choose **Emotes** for emojis sent in chat or **Reacts** for reactions. For a deleted sticker, choose **Stickers**.
 2. [Choose a date range](#choosing-a-custom-range) when people used them.
 3. Open **Filters** and turn on **Deleted** to include them in the rankings and charts.
 
