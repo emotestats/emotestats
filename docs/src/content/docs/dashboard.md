@@ -15,17 +15,19 @@ On **Emotes**, choose **Last 7 days** once you have a week of stats. Switch from
 
 In this [dashboard demo](https://emotestats.gg/demo) example, `:tiredCat:` led the week with 64 messages. The sample emojis change when you reload the demo.
 
-Choose **Bottom** for the [least used emojis](/least-used-emotes/). For emojis nobody sent, select [**Show unused**](/unused-emotes/#on-the-dashboard).
+Choose **Bottom** for the [least used emojis](/least-used-emotes/) people still send.
 
 ## When was an emoji last used?
 
-In **List** view, select **Expand rankings** (the diagonal arrows next to **Grid**). On wider screens, the expanded rankings show **Added**, **Last used** and **Share**. If those columns are missing on your phone, try turning it sideways.
+In **List** view, select **Expand rankings** (the diagonal arrows next to **Grid**). If **Added**, **Last used** and **Share** don't fit on your phone, try turning it sideways.
 
 ![The expanded Top Emotes list shows duckKnife in seventh place, added November 16, 2025 and last used December 26, 2026. Its share is 6.15%.](../../assets/dashboard-rankings.png)
 
-**Last used** shows the most recent use within your dates and filters. For `:duckKnife:`, that's December 26, 2026. Switch to **Reacts** to check its last use as a reaction.
+In the rankings, **Last used** shows the latest use within your dates and filters. For `:duckKnife:`, that's December 26, 2026. Check reactions separately on **Reacts**.
 
-You can change the dates and filters while a panel is expanded. Select **Back to Dashboard** (**Back** on phones) or press **Esc** to return.
+If nobody used it then, [**Show unused**](/unused-emotes/#on-the-dashboard) can show an earlier **Last used** date.
+
+Dates and filters still work in expanded panels. Select **Back to Dashboard** (**Back** on phones) or press **Esc** to return.
 
 ## What does Share mean?
 
@@ -57,7 +59,7 @@ On **Emotes**, open **Filters**. Under **Metric**, switch from **Messages** to *
 
 ![The Emotes filters with Count selected under Metric. Both animation types are on and Deleted, Bots and Integrations are off.](../../assets/dashboard-filters.png)
 
-The expanded list now shows **Occurrences**. That week, `:duckKnife:` appeared **45 times** in **35 messages**. Counting repeats moves it from seventh to tenth.
+That week, `:duckKnife:` appeared **45 times** in **35 messages**. Counting repeats moves it from seventh to tenth. On wider screens, the expanded list shows **Occurrences**.
 
 Under **Activity**, you can also [include bots and integrations](/usage-counts/#do-bots-and-integrations-count).
 
