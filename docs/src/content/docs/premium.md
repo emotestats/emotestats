@@ -1,6 +1,6 @@
 ---
 title: Premium and history retention
-description: See Discord emoji stats older than 90 days, activate EmoteStats Premium on up to three servers and find out what happens to your history if you cancel.
+description: See Discord emote stats older than 90 days, activate EmoteStats Premium on up to three servers and find out what happens to your history if you cancel.
 ---
 
 EmoteStats Premium lets you see stats older than **90 days** on up to **three servers** per subscription. Run `/premium` in Discord to check whether your server has Premium. Only you can see the reply.
