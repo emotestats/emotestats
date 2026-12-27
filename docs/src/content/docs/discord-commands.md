@@ -5,7 +5,7 @@ description: Find EmoteStats slash commands with /help, change the time range, s
 
 Type `/help` in a channel on your Discord server, choose **EmoteStats** and send the command. Only you can see the reply. If you have **Manage Server**, you'll also see **Manager Only**.
 
-![The /help reply groups commands by Emotes, Stickers and Reactions. Manager Only lists commands for checking channel access and importing history.](../../assets/discord-help.png)
+![The /help reply groups commands by Emotes, Stickers and Reactions. Manager Only lists commands for checking which channels the bot can see and importing the week before it joined.](../../assets/discord-help.png)
 
 ## Choosing a command
 
@@ -56,6 +56,6 @@ Results from `/top`, `/bottom`, `/unused`, `/graph` and `/dashboard` are public 
 
 Run `/ping` to check whether EmoteStats responds. Only you can see the **Pong!** reply. If there's no reply or the original command still fails, [contact support](https://emotestats.gg/support) and mention which command you tried.
 
-If commands work but [stats are missing](/missing-stats/), ask someone with **Manage Server** to run `/diagnostics` to check channel access. You only need [`/setup`](/#importing-history) to import earlier activity.
+If the reply says [**No matching emotes in this period**](/missing-stats/#no-matching-emotes-in-this-period), check the dates and filters. For [activity missing from one channel](/missing-stats/#activity-is-missing-from-one-channel), ask someone with **Manage Server** to run `/diagnostics`. You only need [`/setup`](/#importing-history) to import earlier activity.
 
 [View all commands](https://emotestats.gg/commands)
