@@ -3,7 +3,7 @@ title: Checking emoji reactions
 description: Find your Discord server's most and least used reactions and see which custom emojis nobody used as a reaction.
 ---
 
-Run `/top reacts` in Discord to see which of your server's custom emojis people use most as reactions. Standard emojis and emojis from other servers don't appear in the rankings.
+Run `/top reacts` in Discord to see which of your server's custom emojis people use most as reactions. Standard emojis and emojis from other servers don't appear in the reaction rankings. [Your server's 2026 Wrapped](/wrapped/#why-do-the-rankings-and-awards-differ) can give them separate awards for use in messages.
 
 Each emoji [counts once per person on each message](/usage-counts/#reactions-and-stickers). Use [`/graph reacts`](/usage-graphs/) to see how your top reactions change from day to day.
 

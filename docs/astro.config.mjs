@@ -20,7 +20,7 @@ export default defineConfig({
 				{ label: 'Discord Commands', link: '/discord-commands/' },
 				{
 					label: 'Explore Your Stats',
-					items: ['most-used-emojis', 'reactions', 'stickers', 'dashboard', 'usage-graphs'],
+					items: ['most-used-emojis', 'reactions', 'stickers', 'dashboard', 'usage-graphs', 'wrapped'],
 				},
 				{ label: 'Make Room for New Emojis', items: ['unused-emotes', 'least-used-emotes'] },
 				{ label: 'Help and Reference', items: ['missing-stats', 'usage-counts', 'premium', 'privacy'] },

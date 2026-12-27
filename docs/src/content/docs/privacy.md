@@ -7,7 +7,7 @@ Anyone with your Discord server's ID can view its [dashboard](/dashboard/) witho
 
 ## Can I see who used an emoji?
 
-No. [`/top emotes`](/most-used-emojis/), the dashboard and the public API show server totals. In the [dashboard example](/dashboard/#checking-daily-usage), `:duckKnife:` appeared in 35 messages from December 20 to 26. The stats don't show who sent it or in which channels.
+No. [`/top emotes`](/most-used-emojis/), the dashboard and the public API show server totals. In the [dashboard example](/dashboard/#checking-daily-usage), `:duckKnife:` appeared in 35 messages from December 20 to 26. You can't see who sent it. The regular rankings don't break down those 35 messages by channel.
 
 ## Does EmoteStats store my messages?
 
@@ -17,7 +17,7 @@ EmoteStats records when and where you use emotes, stickers and reactions, along 
 
 ## Do private channels count?
 
-Yes. If EmoteStats can see a private channel, activity there can count toward public server totals. To exclude a channel, turn off **View Channel** for EmoteStats there.
+Yes. If EmoteStats can see a private channel, activity there can count toward public server totals. To exclude future activity from a channel, turn off **View Channel** for EmoteStats there.
 
 Someone with **Manage Server** can run `/diagnostics` to check. In the [channel access example](/#checking-channel-access), `#mods` shows **No access**, so it's excluded. `#pets` shows **No history access**, so new activity still counts.
 
