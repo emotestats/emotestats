@@ -5,7 +5,7 @@ description: Find your Discord server's most used, least used and unused sticker
 
 Run `/top stickers` in Discord to see which of your server's stickers people send most often. EmoteStats counts each sticker once per message. Stickers from other servers and Discord sticker packs are left out.
 
-The rankings show six stickers per page by default. Use `/top stickers amount:8` to see eight at a time. To compare daily usage, run `/graph stickers`.
+The rankings show six stickers per page by default. Use `/top stickers amount:8` to see eight at a time. To compare daily usage, run [`/graph stickers`](/usage-graphs/).
 
 ## Least used and unused stickers
 

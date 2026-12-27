@@ -5,7 +5,7 @@ description: Find your Discord server's most and least used reactions and see wh
 
 Run `/top reacts` in Discord to see which of your server's custom emojis people use most as reactions. Standard emojis and emojis from other servers don't appear in the rankings.
 
-Each emoji [counts once per person on each message](/usage-counts/#reactions-and-stickers). Use `/graph reacts` to see how your top reactions change from day to day.
+Each emoji [counts once per person on each message](/usage-counts/#reactions-and-stickers). Use [`/graph reacts`](/usage-graphs/) to see how your top reactions change from day to day.
 
 ## Least used reactions
 
@@ -15,7 +15,7 @@ Run `/bottom reacts` to see which emojis had the fewest reactions. Emojis with n
 2. Choose **Reacts** and [set the same date range](/dashboard/#choosing-a-custom-range).
 3. Select **Bottom** to see the least used reactions.
 
-![With Last 7 days selected, dogConfused has the fewest reactions at 6, followed by dogeWave with 8 and wut with 11.](../../assets/dashboard-bottom-reacts.png)
+![The Reacts tab lists emojis from fewest to most reactions over the last 7 days. Only the top three rows are shown, with 6 for dogConfused, 8 for dogeWave and 11 for wut.](../../assets/dashboard-bottom-reacts.png)
 
 In this [dashboard demo](https://emotestats.gg/demo) example, `:dogConfused:` comes first with six reactions from December 20 to 26.
 
