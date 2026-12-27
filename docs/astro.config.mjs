@@ -17,13 +17,13 @@ export default defineConfig({
 			],
 			sidebar: [
 				{ label: 'Getting Started', link: '/' },
-				{ label: 'Discord commands', link: '/discord-commands/' },
+				{ label: 'Discord Commands', link: '/discord-commands/' },
 				{
-					label: 'Explore your stats',
+					label: 'Explore Your Stats',
 					items: ['most-used-emojis', 'reactions', 'stickers', 'dashboard', 'usage-graphs'],
 				},
-				{ label: 'Make room for new emojis', items: ['unused-emotes', 'least-used-emotes'] },
-				{ label: 'Help and reference', items: ['missing-stats', 'usage-counts', 'privacy'] },
+				{ label: 'Make Room for New Emojis', items: ['unused-emotes', 'least-used-emotes'] },
+				{ label: 'Help and Reference', items: ['missing-stats', 'usage-counts', 'privacy'] },
 			],
 		}),
 	],
