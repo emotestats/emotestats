@@ -85,4 +85,4 @@ Run `/diagnostics` to check which channels EmoteStats can see now. You can fix p
 
 **Import Cancelled** means EmoteStats was removed during the import. The stats it collected are saved, but the import can't resume.
 
-If the dashboard says **The history import was incomplete**, an emote may look unused even if someone sent it that week. To [check unused emotes](/unused-emotes/#on-the-dashboard) without the imported week, [choose a custom range](/dashboard/#choosing-a-custom-range) starting on the first full UTC day after EmoteStats joined.
+If the dashboard says **The history import was incomplete**, an emoji can show zero uses even if someone sent it that week. Before you [choose which emojis to remove](/unused-emotes/#which-emojis-should-i-remove), [choose a custom range](/dashboard/#choosing-a-custom-range) starting on the first full UTC day after EmoteStats joined.

@@ -9,12 +9,12 @@ EmoteStats Premium lets you see stats older than **90 days** on up to **three se
 
 How far back can you look, and how long does EmoteStats keep your stats?
 
-- **Free** shows the last **90 days** of emoji, sticker and reaction stats. EmoteStats keeps up to **12 months** of stats.
+- **Free** shows the last **90 days** of emote, sticker and reaction stats. EmoteStats keeps up to **12 months** of stats.
 - **Premium** shows all saved history. EmoteStats keeps stats older than 12 months while Premium is active. Anyone with [access to the dashboard](/privacy/) can see them.
 
 **Can I see stats from before I subscribed?** Yes. If EmoteStats started tracking your server in June and you activate Premium in December, you can see June's stats again even though they're more than 90 days old.
 
-Premium can't recover deleted stats or fill gaps in tracking. To add emoji and sticker usage from the week before EmoteStats joined, [run `/setup`](/#importing-history) within seven days of adding it. You can do this once per server. It skips reactions.
+Premium can't recover deleted stats or fill gaps in tracking. To add emote and sticker usage from the week before EmoteStats joined, [run `/setup`](/#importing-history) within seven days of adding it. You can do this once per server. It skips reactions.
 
 ## How do I activate Premium?
 

@@ -58,4 +58,4 @@ You can't pick an individual emoji with `/graph`. To check its daily counts, run
 
 Here, `:catScream:` appeared in eight messages on December 20 and none on December 24 or 25.
 
-For an emoji outside the top 25, try **Bottom 10**. If it's in neither group, [check a single day](/dashboard/#choosing-a-custom-range) in the rankings.
+For an emoji outside the top 25, try **Bottom 10**. If it's in neither group, [check a single day](/dashboard/#choosing-a-custom-range) in the rankings. If nobody sent it during those dates, [check the unused list](/unused-emotes/#on-the-dashboard).
