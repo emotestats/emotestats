@@ -13,7 +13,7 @@ No. [`/top emotes`](/most-used-emojis/), the dashboard and the public API show s
 
 EmoteStats reads messages and edits in channels it can access. It doesn't store message content or attachments for analytics. Direct messages don't count toward server stats.
 
-EmoteStats records when and where you use emotes, stickers and reactions, along with the associated Discord user and message IDs.
+EmoteStats records when and where you use emotes, stickers and reactions, along with the associated Discord user and message IDs. [How long EmoteStats keeps stats](/premium/#free-vs-premium) depends on your server's plan.
 
 ## Do private channels count?
 

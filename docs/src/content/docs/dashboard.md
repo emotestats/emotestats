@@ -81,7 +81,7 @@ In this example, **Since Added** covers the two weeks since EmoteStats joined. *
 
 If you [import history](/#importing-history), **Available history** can start up to seven days earlier on **Emotes** and **Stickers**. The import skips reactions, so **Reacts** can still show **Since Added**.
 
-Free servers can view up to 90 days of stats. If your server has Premium and older stats are available, choose **All history** to see everything EmoteStats has saved.
+Free servers can view up to 90 days of stats. If your server has [Premium](/premium/) and older stats are available, choose **All history** to see everything EmoteStats has saved.
 
 ## Deleted emotes and stickers
 
