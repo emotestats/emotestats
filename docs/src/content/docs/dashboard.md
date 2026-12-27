@@ -7,6 +7,8 @@ Run `/dashboard` in your Discord server and select **Open Dashboard**. Anyone wi
 
 Choose **Emotes** for custom emojis sent in chat, **Reacts** for [emoji reactions](/reactions/) or **Stickers** for [sticker usage](/stickers/). Use the calendar next to **Filters** to choose a date range.
 
+If you see a gift on your server dashboard, select [**Open 2026 Wrapped**](/wrapped/) for your recap.
+
 ## Reading the rankings
 
 On **Emotes**, choose **Last 7 days** once you have a week of stats. Switch from **List** to **Grid** to see more emojis at once. Both views use the same order.

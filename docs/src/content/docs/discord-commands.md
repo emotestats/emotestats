@@ -22,6 +22,8 @@ To see which custom emojis people send most often, type `/top` and choose **emot
 
 You can use `/top`, `/bottom` and `/graph` with **emotes**, **reacts** or **stickers**. `/unused` checks **emotes** or **stickers**. To find [unused reactions](/reactions/#finding-unused-reactions), use the dashboard.
 
+Run `/dashboard` to open [your server's dashboard](/dashboard/). If the reply includes **Open 2026 Wrapped**, select it to [see your recap](/wrapped/).
+
 ## Changing the time range
 
 1. Run `/top emotes`. It starts with the longest available time range.
