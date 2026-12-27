@@ -1,23 +1,29 @@
 ---
-title: 2026 Wrapped
-description: Open your Discord server's EmoteStats Wrapped, compare emote rankings and awards, and share your server's year in review.
+title: 🎁 2026 Wrapped
+description: Find your Discord server's 2026 Wrapped with or without the gift button, compare emote rankings and awards, and see why your recap might be empty.
 ---
 
-Use `/dashboard` in your Discord server. The [reply is public in that channel](/discord-commands/#who-can-see-my-commands), including any link to your recap.
+Run `/dashboard` in your Discord server and select **Open 2026 Wrapped** to see your server's year in review. You don't need Premium.
 
-Select **Open 2026 Wrapped** if it appears, or choose **Open Dashboard** and look for the gift on [your server's dashboard](/dashboard/).
+The [reply is public in that channel](/discord-commands/#who-can-see-my-commands). For a reply only you can see, run `/help` instead.
 
-[Try the Wrapped demo](https://emotestats.gg/demo?wrapped=2026) to follow along with the same stats and awards shown here.
+![The /dashboard reply for Demo shows a gift beside “Your server’s Wrapped is here!” and an Open 2026 Wrapped button next to Open Dashboard.](../../assets/discord-wrapped.png)
+
+You can also select **Open 2026 Wrapped** next to the gift on [your server's dashboard](/dashboard/).
 
 ![The Demo Dashboard banner has an Open 2026 Wrapped link next to a gift.](../../assets/wrapped-gift.webp)
 
+If the button is not showing, [try opening your recap directly](#why-cant-i-see-wrapped).
+
+[Try the Wrapped demo](https://emotestats.gg/demo?wrapped=2026) to follow along with the examples below.
+
 ## What dates does Wrapped cover?
 
-Check the dates under **2026 Wrapped**. Your server's year in review can cover just part of 2026. Stickers and reactions can have later start dates.
+Your server's Wrapped always ends on **December 25 (UTC)**. Check the start date under **2026 Wrapped**. Stickers and reactions can start later.
 
 ![The demo covers December 7 to 20, 2026, with reactions from December 14. It shows 2,447 emotes sent, 435 custom reactions and 790 stickers sent.](../../assets/wrapped-overview.webp)
 
-In the demo, people sent **2,447 emotes** and **790 stickers** from December 7 to 20. The **435 custom reactions** cover just December 14 to 20. These totals count the server's own emotes and stickers.
+The demo uses sample dates. From December 7 to 20, people sent **2,447 emotes** and **790 stickers**. The **435 custom reactions** cover just December 14 to 20. These totals count the server's own emotes and stickers.
 
 ## Why do the rankings and awards differ?
 
@@ -34,6 +40,24 @@ Look for `:mlem:` in **The family photo**. It also won **Top reaction** with 34 
 
 Wrapped shows a worldwide rank for **Emotes sent** only if your server is in the top 10% of the EmoteStats servers in the comparison.
 
+## How does the house work?
+
+In the demo, scroll to **Room for everyone?** Select a room to see how many messages included that emote. Choose **Let them in** to bring default emoji like 😭 inside.
+
+Switch to **By channel** to see where each appeared in the most messages. Select a room again to see the count there.
+
+![With By channel selected, the room for 😭 is 318 ft². The detail below the house shows 318 messages across the server and 140 in #general.](../../assets/wrapped-house.webp)
+
+😭 gets **318 ft²** because it appeared in **318 messages** across the server. Of those, **140** were in `#general`.
+
+### What does “Nobody was left outside!” mean?
+
+An empty box means every emote on the server at the time of the recap was used at least once. An emote used only as a reaction gets no room, but it stays out of the box.
+
+In the demo, the box holds four emotes with no recorded messages or reactions. If Wrapped can't tell which emotes went unused, you may see no box at all.
+
+Before replacing an emote, [check recent usage](/unused-emotes/#which-emotes-should-i-remove). Someone may have used it since the recap ended.
+
 ## Why are my dashboard totals different?
 
 Wrapped is a saved recap. New activity and changes to your dashboard filters won't update it. If the dates are still in [your dashboard history](/dashboard/#available-history), try comparing **Emotes sent**.
@@ -41,16 +65,6 @@ Wrapped is a saved recap. New activity and changes to your dashboard filters won
 1. On **Emotes**, [choose the same dates](/dashboard/#choosing-a-custom-range).
 2. Open **Filters** and switch from **Messages** to [**Count**](/dashboard/#counting-repeated-emotes). Leave **Bots** and **Integrations** off.
 3. If an emote has since been removed, [include deleted emotes](/dashboard/#deleted-emotes-and-stickers).
-
-## How does the house work?
-
-Scroll to **Room for everyone?** Each room's size shows how many messages across the server included the emote or default emoji in that room. Select a room to see its stats. The box outside holds unused emotes with no messages or reactions in the recap.
-
-Choose **Let them in** to bring default emoji like 😭 inside. Switch to **By channel** to see where each appeared in the most messages. Select a room again to see the count there.
-
-![With By channel selected, the room for 😭 is 318 ft². The detail below the house shows 318 messages across the server and 140 in #general.](../../assets/wrapped-house.webp)
-
-In the demo, 😭 appeared in **318 messages** across the server. Of those, **140** were in `#general`.
 
 ## Who can see my Wrapped?
 
@@ -60,10 +74,17 @@ To share your recap, select **Copy link** when it appears at the top of Wrapped.
 
 ## Why can't I see Wrapped?
 
-The button is only available for featured recaps. If yours is not featured or the holiday banner is gone, try opening Wrapped directly.
+Only featured recaps get a button in Discord. A missing button doesn't mean Wrapped is unavailable.
 
-1. Select **Open Dashboard** in the `/dashboard` reply.
-2. Add `?wrapped=2026` to the end of the dashboard address and press Enter.
+1. Run `/dashboard` and select **Open Dashboard**.
+2. Look for the gift on [your server's dashboard](/dashboard/) and select **Open 2026 Wrapped**.
+3. If there's no gift, add `?wrapped=2026` to the end of the dashboard address and press Enter.
 
-- **This Wrapped isn't available.** EmoteStats must be installed and your server needs a published 2026 recap. Adding EmoteStats later won't create a past recap. You don't need Premium.
-- **Wrapped couldn't load.** Select **Try again** or return to **Server dashboard**.
+- **This Wrapped isn’t available.** EmoteStats must be installed and your server needs a published 2026 recap. Adding EmoteStats later won't create a past recap.
+- **Wrapped couldn’t load.** Select **Try again** or return to **Server dashboard**.
+
+### Why is my Wrapped empty?
+
+If you see **We left the light on**, your recap loaded. EmoteStats didn't record any emotes, reactions or stickers for those dates.
+
+If people only sent default emoji, you can see a house without the usual rankings.

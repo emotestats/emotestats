@@ -24,11 +24,11 @@ If EmoteStats hasn't joined yet, [add it to your server](/#adding-emotestats) fi
 2. If you see **Buy on Discord** and haven't subscribed yet, [get Premium](https://emotestats.gg/premium). You'll see your monthly price at checkout. Run `/premium` again with the Discord account connected to your subscription.
 3. Choose **Activate Premium** to use an open slot. Each slot covers one server.
 
-![The private /premium reply in Cat Club shows 1/3 slots used. Activate Premium and 1. Dog Park are separate buttons.](../../assets/premium-activate.png)
+![The private /premium reply in the Demo server shows 1/3 slots used. Activate Premium and 1. Dog Park are separate buttons.](../../assets/premium-activate.png)
 
-Here, **Dog Park** already has Premium. Choosing **Activate Premium** adds **Cat Club** and keeps Dog Park covered. The reply changes to **EmoteStats Premium Unlocked** and shows **2/3 slots used**.
+Here, **Dog Park** already has Premium. Choosing **Activate Premium** adds **Demo** and keeps Dog Park covered. The reply changes to **EmoteStats Premium Unlocked** and shows **2/3 slots used**.
 
-![EmoteStats Premium Unlocked confirms Cat Club has Premium. Open Dashboard, Support Server and Remove Premium are below the reply.](../../assets/premium-unlocked.png)
+![EmoteStats Premium Unlocked confirms Demo has Premium. Open Dashboard, Support Server and Remove Premium are below the reply.](../../assets/premium-unlocked.png)
 
 Repeat these steps in each server you want to cover.
 
@@ -36,9 +36,9 @@ Repeat these steps in each server you want to cover.
 
 Select **Open Dashboard** in the reply. Open the calendar next to **Filters** and choose **All history**.
 
-![Cat Club's dashboard with All history selected. The dates run from June 1 to December 26 and tiredCat leads with 64 messages.](../../assets/dashboard-premium.webp)
+![Demo's dashboard with All history selected. The dates run from June 1 to December 26 and tiredCat leads with 64 messages.](../../assets/dashboard-premium.webp)
 
-In Cat Club, `:tiredCat:` appeared in 32 messages over the **Last 90 days**. With **All history** selected, the count rises to **64**. To check June alone, [choose a custom range](/dashboard/#choosing-a-custom-range).
+On the **Demo** server, `:tiredCat:` appeared in 32 messages over the **Last 90 days**. With **All history** selected, the count rises to **64**. To check June alone, [choose a custom range](/dashboard/#choosing-a-custom-range).
 
 In Discord, run `/top emotes` to see the rankings for the longest period you can view. With enough history, the [time range dropdown](/discord-commands/#changing-the-time-range) also offers **Last 6 months**, **Last 12 months** and **Last 2 years**. [`/unused emotes`](/unused-emotes/) still starts with **Last 30 days** when possible.
 
@@ -48,7 +48,7 @@ Run `/premium` in the **new server**. Select the server you want to move a slot 
 
 In the first example, choosing **1. Dog Park** instead of **Activate Premium** brings up this confirmation.
 
-![Move Premium shows Dog Park to Cat Club, the source server ID and a warning about permanently deleting stats older than 12 months.](../../assets/premium-move.png)
+![Move Premium shows Dog Park to Demo, the source server ID and a warning about permanently deleting stats older than 12 months.](../../assets/premium-move.png)
 
 :::caution
 Moving or removing a slot immediately returns the previous server to the 90-day viewing limit. Stats older than 12 months will be permanently deleted. Stats don't move between servers.

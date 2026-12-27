@@ -50,7 +50,9 @@ The dropdown only appears when there's more than one range to choose from. For s
 
 For stats older than 90 days, run `/premium` to [check whether your server has Premium](/premium/).
 
-Only the person who ran the command can use its dropdown and buttons. The controls disappear after **two minutes**. Run the command yourself to bring them back.
+Only the person who ran the command can change the time range or use **Previous** and **Next**. Those controls disappear after **two minutes**. Run the command yourself to bring them back.
+
+If the reply includes **Open 2026 Wrapped**, anyone who can see the reply can still [open the recap](/wrapped/) after those controls disappear.
 
 ## Who can see my commands?
 
