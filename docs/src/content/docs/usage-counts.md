@@ -24,7 +24,7 @@ If you deleted the emote itself, [check its past usage on the dashboard](/dashbo
 
 ## Reactions and stickers
 
-If three people react to the same message with `:duckKnife:`, that's three reactions in [`/top reacts`](/reactions/). Your reaction counts once, even if you remove it and add it again or use a Super Reaction with the same emoji.
+If three people react to the same message with `:duckKnife:`, that's three reactions in [`/top reacts`](/reactions/). Your reaction counts once, even if you remove it and add it again or use a Super Reaction with the same emote.
 
 In [`/top stickers`](/stickers/), each sticker counts once per message.
 

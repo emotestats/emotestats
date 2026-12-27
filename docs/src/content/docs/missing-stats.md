@@ -1,36 +1,36 @@
 ---
 title: Troubleshooting missing stats
-description: Check why your Discord dashboard is empty, why an emoji is missing from the rankings or why a history import skipped channels.
+description: Check why your Discord dashboard is empty, why an emote is missing from the rankings or why a history import skipped channels.
 ---
 
-If it looks like EmoteStats is not tracking emojis, try one uploaded to your server. Standard emojis like 👍 and custom emojis from other servers don't appear in the rankings.
+If EmoteStats isn't tracking an emote, check which server it comes from. Default emoji like 👍 and emotes from other servers don't appear in the rankings.
 
 ## No matching emotes in this period
 
-Here, `/top emotes` shows no results because nobody has sent a custom emoji since EmoteStats joined. You can also get this reply when nothing matches your dates or filters.
+Here, `/top emotes` shows no results because nobody has sent an emote since EmoteStats joined. You can also get this reply when nothing matches your dates or filters.
 
 ![Top Emotes shows no results for All history, starting December 27. The reply says “No matching emotes in this period.”](../../assets/discord-no-emotes.png)
 
-1. [Send a custom emoji](/#how-do-i-know-if-its-working) and run `/top emotes` again without a `type` filter. Earlier replies won't update on their own.
-2. If you used the emoji as a reaction, check [`/top reacts`](/reactions/) instead.
+1. [Send an emote](/#how-do-i-know-if-its-working) and run `/top emotes` again without a `type` filter. Earlier replies won't update on their own.
+2. If you used the emote as a reaction, check [`/top reacts`](/reactions/) instead.
 3. Check the dates below the results. If there's a [time range dropdown](/discord-commands/#changing-the-time-range), try a longer period.
 4. If the list is still empty, [check channel access](#activity-is-missing-from-one-channel).
 
 ## Why is my dashboard empty?
 
-Run `/dashboard` in Discord and select **Open Dashboard**. If you see **It’s quiet in here**, there's no data to show yet. Send one of your server's custom emojis or stickers in Discord.
+Run `/dashboard` in Discord and select **Open Dashboard**. If you see **It’s quiet in here**, there's no data to show yet. Send one of your server's emotes or stickers in Discord.
 
 ![The empty dashboard says “It’s quiet in here.” It suggests sending a server emote or sticker and checking channel access with /diagnostics.](../../assets/dashboard-quiet.png)
 
 ### How long does it take to see data?
 
-On the **It’s quiet in here** screen, the dashboard checks for your first stats about once a minute and when you return to the tab. If it's still empty after you send an emoji, [check channel access](#activity-is-missing-from-one-channel).
+On the **It’s quiet in here** screen, the dashboard checks for your first stats about once a minute and when you return to the tab. If it's still empty after you send an emote, [check channel access](#activity-is-missing-from-one-channel).
 
 If you see **Looking for your first stats**, EmoteStats is importing history. You can [check progress in Discord](#checking-import-progress).
 
 ## An emote is missing
 
-Check **Emotes** for messages and **Reacts** for reactions. You can see **No reaction stats yet** even if people have sent that emoji in messages.
+Check **Emotes** for messages and **Reacts** for reactions. You can see **No reaction stats yet** even if people have sent that emote in messages.
 
 Select **Reset filters** whenever it appears, for example under **No stats match your filters**. Then [check the date range](/dashboard/#choosing-a-custom-range). The dashboard uses UTC, so the date can differ from the one you see in Discord.
 
@@ -38,7 +38,7 @@ Under [**Filters** → **Activity**](/usage-counts/#do-bots-and-integrations-cou
 
 ## An emote or sticker was deleted
 
-To find [an emoji or sticker you removed](/dashboard/#deleted-emotes-and-stickers), choose dates when people used it. Open **Filters** and turn on **Deleted**. Discord commands leave it out.
+To find [an emote or sticker you removed](/dashboard/#deleted-emotes-and-stickers), choose dates when people used it. Open **Filters** and turn on **Deleted**. Discord commands leave it out.
 
 If the dashboard says all matches were removed, select **Show Deleted** instead.
 
@@ -49,7 +49,7 @@ Ask someone with **Manage Server** to run `/diagnostics` in Discord and find the
 - **No access** means EmoteStats can't see the channel. Check its **View Channel** permission.
 - With **No history access**, new activity still counts. For imports, check **Read Message History**. Voice channels also require **Connect**.
 
-Select **Refresh** after changing permissions or if the channel shows **Unverified**. Then send a new message with a custom emoji and run `/top emotes` again.
+Select **Refresh** after changing permissions or if the channel shows **Unverified**. Then send a new message with an emote and run `/top emotes` again.
 
 If you've [opted out of tracking](/privacy/#how-do-i-opt-out-of-tracking), your own messages and reactions won't count.
 
@@ -85,4 +85,4 @@ Run `/diagnostics` to check which channels EmoteStats can see now. You can fix p
 
 **Import Cancelled** means EmoteStats was removed during the import. The stats it collected are saved, but the import can't resume.
 
-If the dashboard says **The history import was incomplete**, an emote may look unused even if someone sent it that week. To [check unused emotes](/unused-emotes/#on-the-dashboard) without the imported week, [choose a custom range](/dashboard/#choosing-a-custom-range) starting on the first full UTC day after EmoteStats joined.
+If the dashboard says **The history import was incomplete**, an emote can show zero uses even if someone sent it that week. Before you [decide which emotes to remove](/unused-emotes/#which-emotes-should-i-remove), [choose a custom range](/dashboard/#choosing-a-custom-range) starting on the first full UTC day after EmoteStats joined.

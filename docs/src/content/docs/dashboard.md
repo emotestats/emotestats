@@ -1,25 +1,25 @@
 ---
 title: Using the dashboard
-description: See when a Discord emoji was last used, read usage percentages and daily trends, and check past stats for deleted emojis and stickers.
+description: See when a Discord emote was last used, read usage percentages and daily trends, and check past stats for deleted emotes and stickers.
 ---
 
 Run `/dashboard` in your Discord server and select **Open Dashboard**. Anyone with your server's ID can [view its stats](/privacy/).
 
-Choose **Emotes** for custom emojis sent in chat, **Reacts** for [emoji reactions](/reactions/) or **Stickers** for [sticker usage](/stickers/). Use the calendar next to **Filters** to choose a date range.
+Choose **Emotes** for messages, **Reacts** for [reactions](/reactions/) or **Stickers** for [sticker usage](/stickers/). Use the calendar next to **Filters** to choose a date range.
 
 If you see a gift on your server dashboard, select [**Open 2026 Wrapped**](/wrapped/) for your recap.
 
 ## Reading the rankings
 
-On **Emotes**, choose **Last 7 days** once you have a week of stats. Switch from **List** to **Grid** to see more emojis at once. Both views use the same order.
+On **Emotes**, choose **Last 7 days** once you have a week of stats. Switch from **List** to **Grid** to see more emotes at once. Both views use the same order.
 
 ![The Emotes tab with Last 7 days and Grid selected. Top Emotes shows tiredCat first with 64 messages and duckKnife seventh with 35.](../../assets/dashboard.png)
 
-In this [dashboard demo](https://emotestats.gg/demo) example, `:tiredCat:` led the week with 64 messages. The sample emojis change when you reload the demo.
+In this [dashboard demo](https://emotestats.gg/demo) example, `:tiredCat:` led the week with 64 messages. The sample emotes change when you reload the demo.
 
-Choose **Bottom** for the [least used emojis](/least-used-emotes/) people still send.
+Choose **Bottom** for the [least used emotes](/least-used-emotes/) people still send.
 
-## When was an emoji last used?
+## <span id="when-was-an-emoji-last-used">When was an emote last used?</span>
 
 In **List** view, select **Expand rankings** (the diagonal arrows next to **Grid**). If **Added**, **Last used** and **Share** don't fit on your phone, try turning it sideways.
 
@@ -33,29 +33,29 @@ Dates and filters still work in expanded panels. Select **Back to Dashboard** (*
 
 ## What does Share mean?
 
-**Share** is each emoji's percentage of the total for your dates and filters. Expand **Top Emotes %** and select an emoji in the breakdown to highlight its slice.
+**Share** is each emote's percentage of the total for your dates and filters. Expand **Top Emotes %** and select an emote in the breakdown to highlight its slice.
 
 ![The expanded percentage chart highlights duckKnife with 35 messages and a 6.2% share.](../../assets/dashboard-share.png)
 
-The counts for all 19 emojis add up to 569. A message with both `:duckKnife:` and `:tiredCat:` adds one to each emoji's count.
+The counts for all 19 emotes add up to 569. A message with both `:duckKnife:` and `:tiredCat:` adds one to each emote's count.
 
 For `:duckKnife:`, 35 out of 569 gives **6.15%** in the list. The chart rounds that to **6.2%**.
 
-The chart groups emojis outside the top 20 under **Other Emotes**. Check the expanded list for their individual shares.
+The chart groups emotes outside the top 20 under **Other Emotes**. Check the expanded list for their individual shares.
 
 ## Checking daily usage
 
-Expand **Top Emote Trends**. Select an emoji's name below the graph to pin its line. Drag across the graph or use the left and right arrow keys to see how often it was used each day. Select the name again to unpin it.
+Expand **Top Emote Trends**. Select an emote's name below the graph to pin its line. Drag across the graph or use the left and right arrow keys to see how often it was used each day. Select the name again to unpin it.
 
 ![The expanded trends chart shows duckKnife pinned, with 14 messages on December 23.](../../assets/dashboard-trends.png)
 
 From December 20 to 26, `:duckKnife:` appeared in 35 messages, including 14 on December 23 and none on December 20.
 
-When more than ten emojis were used, the graph starts on **Top 10**. Choose **Bottom 10** for the least used or **All** for up to the top 25. Switching to **Bottom** in the rankings doesn't change the graph.
+When more than ten emotes were used, the graph starts on **Top 10**. Choose **Bottom 10** for the least used or **All** for up to the top 25. Switching to **Bottom** in the rankings doesn't change the graph.
 
-For emojis outside both groups, [check the expanded list](#when-was-an-emoji-last-used) for totals and last use.
+For emotes outside both groups, [check the expanded list](#when-was-an-emote-last-used) for totals and last use.
 
-## Counting repeated emojis
+## <span id="counting-repeated-emojis">Counting repeated emotes</span>
 
 On **Emotes**, open **Filters**. Under **Metric**, switch from **Messages** to **Count** to [include repeats](/usage-counts/).
 
@@ -87,9 +87,9 @@ Free servers can view up to 90 days of stats. If your server has [Premium](/prem
 
 ## Deleted emotes and stickers
 
-Discord commands leave out deleted emojis and stickers. The dashboard shows their stats for dates within your server's [available history](#available-history).
+Discord commands leave out deleted emotes and stickers. The dashboard shows their stats for dates within your server's [available history](#available-history).
 
-1. Choose **Emotes** for emojis sent in chat or **Reacts** for reactions. For a deleted sticker, choose **Stickers**.
+1. Choose **Emotes** for messages or **Reacts** for reactions. For a deleted sticker, choose **Stickers**.
 2. [Choose a date range](#choosing-a-custom-range) when people used them.
 3. Open **Filters** and turn on **Deleted** to include them in the rankings and charts.
 
@@ -97,4 +97,4 @@ With **Since Added** selected, `:popCat:` ranks first with 125 messages, most re
 
 ![The expanded Top Emotes list shows a red Deleted label next to popCat in first place.](../../assets/dashboard-deleted.webp)
 
-If you upload another emoji or sticker with the same name, EmoteStats tracks it separately. Look for the **Deleted** label on the original.
+If you upload another emote or sticker with the same name, EmoteStats tracks it separately. Look for the **Deleted** label on the original.

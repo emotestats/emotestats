@@ -5,7 +5,7 @@ description: Find out who can see your Discord server's stats, what EmoteStats r
 
 Anyone with your Discord server's ID can view its [dashboard](/dashboard/) without joining the server or signing in. You can [opt out of tracking](#how-do-i-opt-out-of-tracking) in Discord.
 
-## Can I see who used an emoji?
+## <span id="can-i-see-who-used-an-emoji">Can I see who used an emote?</span>
 
 No. [`/top emotes`](/most-used-emojis/), the dashboard and the public API show server totals. In the [dashboard example](/dashboard/#checking-daily-usage), `:duckKnife:` appeared in 35 messages from December 20 to 26. You can't see who sent it. The regular rankings don't break down those 35 messages by channel.
 

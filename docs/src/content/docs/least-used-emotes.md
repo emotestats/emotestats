@@ -1,9 +1,9 @@
 ---
-title: Finding your least used emojis
-description: Compare /bottom emotes and /unused emotes in Discord and check reactions before replacing an emote.
+title: Finding your least used emotes
+description: Compare /bottom emotes and /unused emotes in Discord, check reactions and make room for animated or non-animated emotes.
 ---
 
-Run `/bottom emotes` in Discord to see which custom emojis appear in the fewest messages from people in your server. Emotes with zero messages are left out. For the least used reactions, run [`/bottom reacts`](/reactions/#least-used-reactions).
+Run `/bottom emotes` in Discord to see which emotes appear in the fewest messages from people in your server. Emotes with zero messages are left out. For the least used reactions, run [`/bottom reacts`](/reactions/#least-used-reactions).
 
 Use [`/unused emotes`](/unused-emotes/) to find emotes nobody used in a message or as a reaction. Even a reaction from a bot counts as a use.
 
@@ -11,32 +11,36 @@ Use [`/unused emotes`](/unused-emotes/) to find emotes nobody used in a message 
 
 `/bottom` starts with the longest available time range. `/unused` defaults to **Last 30 days** when available. If you see dropdowns below the lists, choose the same range for both.
 
-Say your server has three emotes and you check the last 30 days.
+In this example, **Sent** counts messages over one week. All the messages and reactions came from people.
 
-| Emote | Messages | Reactions |
+| Emote | Sent | Reacts |
 | --- | ---: | ---: |
-| `:wave:` | 1 | 42 |
-| `:gg:` | 0 | 8 |
-| `:hype:` | 0 | 0 |
+| `:dogConfused:` | 7 | 6 |
+| `:doggoWink:` | 0 | 33 |
+| `:doge2:` | 0 | 0 |
 
-`/bottom emotes` shows `:wave:` because it appeared in one message. Its 42 reactions don't affect the ranking.
-
-`/unused emotes` shows only `:hype:`.
-
-`:gg:` appears on neither list. Nobody sent it in a message, but people used it as a reaction eight times.
-
-## Making room for animated emotes
-
-Start with `/unused emotes type:animated`. If that list is empty, try `/bottom emotes type:animated`. Before replacing one, check `/top reacts type:animated` to see if it's a [popular reaction](/most-used-emojis/#comparing-messages-and-reactions).
+- `/bottom emotes` shows `:dogConfused:` because it appeared in seven messages. Its six reactions don't affect the ranking.
+- Only `:doge2:` qualifies for `/unused emotes`. Check [when it was added](/unused-emotes/#which-emotes-should-i-remove) before replacing it.
+- `:doggoWink:` appears on neither list. Nobody sent it in a message, but it was the [second most popular reaction](/most-used-emojis/#comparing-messages-and-reactions).
 
 ## On the dashboard
 
-Run `/dashboard` in Discord, open the **Emotes** tab and select **Bottom** next to **Top**.
+Run `/dashboard` in Discord and select **Open Dashboard**. On **Emotes**, choose **Last 7 days** and select **Bottom** next to **Top**.
 
-![Bottom Emotes with Bottom selected and mlem first with 35 messages.](../../assets/least-used-emotes.png)
+![Bottom Emotes for the last seven days shows dogConfused in seven messages, dogeWave in 13 and wut in 19.](../../assets/least-used-emotes.png)
 
-In this example from the [dashboard demo](https://emotestats.gg/demo), `:mlem:` comes first with 35 messages.
+In this [dashboard demo](https://emotestats.gg/demo) example, `:dogConfused:` comes first with seven messages. Switch to **Reacts** and check **Bottom** for the same dates.
 
-To see emotes with no messages, select **Show unused**. Switch to **Messages + Reacts** to exclude emotes people used as reactions.
+![Bottom Reacts for the same week shows six reactions for dogConfused, eight for dogeWave and 11 for wut.](../../assets/dashboard-bottom-reacts.png)
 
-To see only animated emotes, open **Filters** on the **Emotes** tab. Leave **Animated** on and turn off **Non-animated**.
+Of the emotes people reacted with, `:dogConfused:` had the fewest reactions. **Bottom** leaves out emotes with zero reactions. Try a longer range to see if it usually ranks near the bottom or just had a quiet week.
+
+To see emotes with no messages, select **Show unused** on **Emotes**. Switch to **Messages + Reacts** to exclude emotes people used as reactions.
+
+## Making room for animated emotes
+
+Start with `/unused emotes type:animated`. If that list is empty, try `/bottom emotes type:animated`. Before replacing one, check `/top reacts type:animated` to see if it's a popular reaction.
+
+For non-animated emotes, start with `/unused emotes type:non-animated`. Use the same `type` with `/bottom emotes` and `/top reacts`.
+
+On the dashboard, open **Filters**. Leave **Animated** on and turn off **Non-animated** for animated emotes, or do the reverse for non-animated emotes. After switching to **Reacts**, set the filter again.
