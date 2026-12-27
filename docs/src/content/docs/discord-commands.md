@@ -46,6 +46,8 @@ For the full list, run `/dashboard`, select **Open Dashboard** and [expand the r
 
 The dropdown only appears when there's more than one range to choose from. For specific dates, [choose a custom range on the dashboard](/dashboard/#choosing-a-custom-range).
 
+For stats older than 90 days, run `/premium` to [check whether your server has Premium](/premium/).
+
 Only the person who ran the command can use its dropdown and buttons. The controls disappear after **two minutes**. Run the command yourself to bring them back.
 
 ## Who can see my commands?
