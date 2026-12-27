@@ -1,6 +1,6 @@
 ---
 title: How to set up EmoteStats
-description: Add EmoteStats to your Discord server, check channel permissions and use /setup to import activity from the seven days before the bot joined.
+description: Add EmoteStats to Discord, check your first emoji stats with /top emotes and use /setup to import the week before the bot joined.
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
@@ -11,7 +11,7 @@ EmoteStats is a Discord bot that tracks your server's custom emojis, stickers an
 
 [Add EmoteStats to Discord](https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup) and choose your server. You can also get the link with `/invite` in a server that already has EmoteStats.
 
-Once installed, the bot tracks new activity in [channels it can access](#checking-channel-access). You only need [`/setup`](#importing-history) to import earlier activity.
+Once installed, EmoteStats tracks new activity in [channels it can access](#checking-channel-access). You only need [`/setup`](#importing-history) to import earlier activity.
 
 ## Viewing your stats
 
@@ -22,7 +22,18 @@ Once installed, the bot tracks new activity in [channels it can access](#checkin
   <LinkCard title="Missing stats" href="/missing-stats/" />
 </CardGrid>
 
-Run [`/top emotes`](/most-used-emojis/), [`/top reacts`](/reactions/) or [`/top stickers`](/stickers/) in Discord to see what's popular. Use `/dashboard` for a day-by-day breakdown.
+### How do I know if it's working?
+
+1. In a channel EmoteStats can see, send one of your server's custom emojis.
+2. Run [`/top emotes`](/most-used-emojis/) in Discord without any options.
+
+In this example, `:tiredCat:` appeared in one message. **Top Emotes** shows **1 use**.
+
+![The server's first stats show tiredCat with 1 use. All history starts on December 27, when the bot was installed.](../../assets/discord-first-emote.png)
+
+If you see [**No matching emotes in this period**](/missing-stats/#no-matching-emotes-in-this-period), a server manager can [check the channel with `/diagnostics`](#checking-channel-access).
+
+Use [`/top reacts`](/reactions/) for reactions and [`/top stickers`](/stickers/) for stickers. Run `/dashboard` for a day-by-day breakdown.
 
 [Using Discord commands](/discord-commands/) · [Try the dashboard demo](https://emotestats.gg/demo)
 
@@ -30,7 +41,7 @@ Run [`/top emotes`](/most-used-emojis/), [`/top reacts`](/reactions/) or [`/top 
 
 Run `/diagnostics` to see which channels EmoteStats can access. You'll need **Manage Server**.
 
-![EmoteStats marks #pets with a yellow dot for No history access. The reply suggests checking View Channel and Read Message History, then selecting Refresh.](../../assets/discord-diagnostics.webp)
+![The /diagnostics reply shows access to 3 of 5 channels. A yellow dot marks #pets as No history access and a red dot marks #mods as No access.](../../assets/discord-diagnostics.webp)
 
 In `#pets`, **No history access** means EmoteStats tracks new activity but can't read older messages. To include `#pets` in your import, give EmoteStats **Read Message History** there and select **Refresh**.
 
@@ -51,7 +62,7 @@ You have seven days after EmoteStats joins to start. Each server gets **one impo
 
 <div class="setup-reply">
 
-![EmoteStats marks #pets and three other channels as Ready to import. The Import 7 Days button is between Refresh and Cancel.](../../assets/discord-setup.webp)
+![The /setup reply marks #pets and three other channels as Ready to import. The Import 7 Days button is between Refresh and Cancel.](../../assets/discord-setup.webp)
 
 </div>
 

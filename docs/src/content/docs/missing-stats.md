@@ -1,13 +1,38 @@
 ---
 title: Troubleshooting missing stats
-description: Find missing emojis and stickers, check channel permissions and see why a Discord history import skipped channels or stopped early.
+description: Check why your Discord dashboard is empty, why an emoji is missing from the rankings or why a history import skipped channels.
 ---
 
-Run `/dashboard` in Discord and select **Open Dashboard**. If you see **Reset filters**, use it first. Then [check the date range](/dashboard/#choosing-a-custom-range). The dashboard uses UTC, so the date can differ from the one you see in Discord.
+If it looks like EmoteStats is not tracking emojis, try one uploaded to your server. Standard emojis like 👍 and custom emojis from other servers don't appear in the rankings.
+
+## No matching emotes in this period
+
+Here, `/top emotes` shows no results because nobody has sent a custom emoji since EmoteStats joined. You can also get this reply when nothing matches your dates or filters.
+
+![Top Emotes shows no results for All history, starting December 27. The reply says “No matching emotes in this period.”](../../assets/discord-no-emotes.png)
+
+1. [Send a custom emoji](/#how-do-i-know-if-its-working) and run `/top emotes` again without a `type` filter. Earlier replies won't update on their own.
+2. If you used the emoji as a reaction, check [`/top reacts`](/reactions/) instead.
+3. Check the dates below the results. If there's a [time range dropdown](/discord-commands/#changing-the-time-range), try a longer period.
+4. If the list is still empty, [check channel access](#activity-is-missing-from-one-channel).
+
+## Why is my dashboard empty?
+
+Run `/dashboard` in Discord and select **Open Dashboard**. If you see **It’s quiet in here**, there's no data to show yet. Send one of your server's custom emojis or stickers in Discord.
+
+![The empty dashboard says “It’s quiet in here.” It suggests sending a server emote or sticker and checking channel access with /diagnostics.](../../assets/dashboard-quiet.png)
+
+### How long does it take to see data?
+
+On the **It’s quiet in here** screen, the dashboard checks for your first stats about once a minute and when you return to the tab. If it's still empty after you send an emoji, [check channel access](#activity-is-missing-from-one-channel).
+
+If you see **Looking for your first stats**, EmoteStats is importing history. You can [check progress in Discord](#checking-import-progress).
 
 ## An emote is missing
 
-Check **Emotes** if someone sent it in a message or **Reacts** if they used it as a reaction.
+Check **Emotes** for messages and **Reacts** for reactions. You can see **No reaction stats yet** even if people have sent that emoji in messages.
+
+Select **Reset filters** whenever it appears, for example under **No stats match your filters**. Then [check the date range](/dashboard/#choosing-a-custom-range). The dashboard uses UTC, so the date can differ from the one you see in Discord.
 
 Under [**Filters** → **Activity**](/usage-counts/#do-bots-and-integrations-count), turn on **Bots** to include bot messages and reactions. On **Emotes**, turn on **Integrations** for messages sent through webhooks.
 
@@ -24,7 +49,9 @@ Ask someone with **Manage Server** to run `/diagnostics` in Discord and find the
 - **No access** means EmoteStats can't see the channel. Check its **View Channel** permission.
 - With **No history access**, new activity still counts. For imports, check **Read Message History**. Voice channels also require **Connect**.
 
-Select **Refresh** after changing permissions or if the channel shows **Unverified**.
+Select **Refresh** after changing permissions or if the channel shows **Unverified**. Then send a new message with a custom emoji and run `/top emotes` again.
+
+If you've [opted out of tracking](/privacy/#how-do-i-opt-out-of-tracking), your own messages and reactions won't count.
 
 ## Stats from before EmoteStats joined
 
