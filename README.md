@@ -36,7 +36,7 @@ Dive deeper into your stats with interactive charts and a day-by-day breakdown o
 
 [![Demo dashboard with emote rankings, usage shares, and daily trends](.github/assets/readme-dashboard.png)][Demo]
 
-[Add to Discord]: https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot&permissions=85056
+[Add to Discord]: https://discord.com/oauth2/authorize?client_id=701648502404677662&scope=bot+applications.commands&permissions=85056&response_type=code&redirect_uri=https%3A%2F%2Femotestats.gg%2Fsetup
 [Demo]: https://emotestats.gg/demo
 [Docs]: https://docs.emotestats.gg/
 [Commands]: https://emotestats.gg/commands
